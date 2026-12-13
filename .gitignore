@@ -1,3 +1,10 @@
+# python 缓存
 __pycache__/*
 *.pyc
 *.pyo
+
+# pycharm 配置
+.idea/
+
+# python 虚拟环境
+.venv/
